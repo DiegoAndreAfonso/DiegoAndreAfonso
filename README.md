@@ -73,8 +73,8 @@ Graduação em andamento.
 
 - **GitHub:** [DiegoAndreAfonso](https://github.com/DiegoAndreAfonso)
 - **LinkedIn:** [Diego André Afonso](https://www.linkedin.com/in/diego-andr%C3%A9-afonso/)
-- **Portfólio pessoal:** [diego.advogadosmca.com.br](https://diego.advogadosmca.com.br/)
-- **Portfólio da KDTech:** [kdtech.advogadosmca.com.br](https://kdtech.advogadosmca.com.br/)
+- **Portfólio pessoal:** [diego.kdtech.dev](https://diego.kdtech.dev/)
+- **Portfólio da KDTech:** [kdtech.dev](https://kdtech.dev/)
 
 ---
 
